@@ -51,7 +51,7 @@
 	"oathauth-verify-for-user": "Ověřit, zda má uživatel aktivovánu dvoufaktorovou autentizaci",
 	"right-oathauth-disable-for-user": "Vypínání dvoufaktorové autentizace jiným uživatelům",
 	"action-oathauth-disable-for-user": "vypnout jinému uživateli dvoufaktorovou autentizaci",
-	"right-oathauth-recover-for-user": "Obnovit dvoufaktorové ověření pro uživatele",
+	"right-oathauth-recover-for-user": "Obnovování dvoufaktorového ověření uživatelům",
 	"action-oathauth-recover-for-user": "obnovit dvoufaktorové ověření pro uživatele",
 	"right-oathauth-verify-user": "Ověřování uživatelů, zda mají aktivovánu dvoufaktorovou autentizaci",
 	"action-oathauth-verify-user": "ověřit, zda má uživatel aktivovánu dvoufaktorovou autentizaci",
