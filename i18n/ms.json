@@ -114,7 +114,7 @@
 	"logentry-oath-disable-self": "Pengesahihan dwifaktor {{GENDER:$2|dilumpuhkan}}",
 	"logentry-oath-enable-self": "Pengesahihan dwifaktor {{GENDER:$2|didayakan}}",
 	"logentry-oath-recover": "$1 {{GENDER:$2|telah menjana}} {{PLURAL:$4|kod|kod-kod}} pemulihan tambahan untuk $3",
-	"logentry-oath-verify": "$1 {{JANTINA:$2|memeriksa}} sekiranya $3 telah mendayakan pengesahihan dwifaktor",
+	"logentry-oath-verify": "$1 {{GENDER:$2|telah memeriksa}} sekiranya $3 telah mendayakan pengesahihan dwifaktor",
 	"logentry-oath-verify-failed": "Percubaan pengesahihan dwifaktor gagal",
 	"logentry-oath-verify-success": "Percubaan pengesahihan dwifaktor berjaya",
 	"log-action-filter-oath": "Jenis operasi pengesahihan dwifaktor:",
