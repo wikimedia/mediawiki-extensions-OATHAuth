@@ -1,15 +1,22 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"oathauth-recoverycodes-download": "ڈاؤن لوڈ",
 	"oathauth-recoverycodes-copy": "نقل کرو",
+	"oathauth-recover-for-user-legend": "ورتکار کیتے اضافی بحالی {{PLURAL:$1|کوڈ|کوڈ}} بݨاؤ",
 	"oathauth-enteruser": "ورتݨ ناں:",
+	"oathauth-user-not-does-not-have-oath-enabled": "ورتکار کول ݙو عنصری تصدیق فعال کائنی، تاں غیر فعال کرݨ کیتے کجھ کائنی۔",
 	"oathauth-auth-recovery-code-label": "بحالی کوڈ",
+	"oathauth-user-not-found": "ایں ناں نال کوئی ورتکار کھاتہ کائنی ملیا",
+	"oathauth-verify-automatic-comment": "ورتکار گروہاں واسطے اہلیت چیک کرݨ واسطے خودکار تصدیق",
 	"oathauth-notifications-recoverycodesleft-help": "مدد",
 	"oathauth-notifications-recoverycodes-generated-for-user-help": "مدد",
+	"oathauth-notifications-recoverycodes-generated-for-user-contact": "سائٹ منتظم نال رابطہ کرو",
+	"oathauth-notifications-recoverycodes-generated-for-user-primary": "اپݨیاں ݙو عنصری تصدیق ترتیباں چیک کرو",
 	"oathauth-authenticator-delete": "ہٹاؤ",
 	"oathauth-passkey-dialog-back": "پچھوں",
 	"oathauth-2fa-required-groups-on-project": "$2 $3 اتے"

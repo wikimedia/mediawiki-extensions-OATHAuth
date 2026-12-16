@@ -19,6 +19,7 @@
 	"oathauth-secret": "A kétlépcsős hitelesítés titkos kulcsa:",
 	"oathauth-enable": "A kétlépcsős hitelesítés engedélyezése",
 	"oathauth-recoverycodes": "Ezt akkor használd, ha elveszíted a hozzáférést a kétlépcsős hitelesítési módjaidhoz.",
+	"oathauth-recoverycodes-none": "Kérjük, hozz létre {{PLURAL:$1|egy helyreállítási kódot|helyreállítási kódokat}}, hogy visszaállíthasd a hozzáférésedet a fiókodhoz, ha elveszíted a hozzáférést a kétlépcsős hitelesítési módjaidhoz.",
 	"oathauth-recoverycodes-important": "Ez a lépés fontos! Ne hagyd ki!",
 	"oathauth-recoverycodes-neveragain": "Ezek a kódok többé nem jelennek meg!",
 	"oathauth-recoverytokens-createdat": "Létrehozott helyreállítási kódok: $1",
