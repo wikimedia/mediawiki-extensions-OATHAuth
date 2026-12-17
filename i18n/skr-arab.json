@@ -1,12 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"oathauth-recoverycodes-download": "ڈاؤن لوڈ",
 	"oathauth-recoverycodes-copy": "نقل کرو",
 	"oathauth-enteruser": "ورتݨ ناں:",
+	"oathauth-user-not-found": "ایں ناں نال کوئی ورتکار کھاتہ کائنی ملیا",
 	"oathauth-notifications-recoverycodesleft-help": "مدد",
 	"oathauth-authenticator-delete": "ہٹاؤ"
 }

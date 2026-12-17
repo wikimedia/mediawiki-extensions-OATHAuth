@@ -79,7 +79,7 @@
 	"oath-log-name": "Log pengesahihan dwifaktor",
 	"oath-log-header": "Acara-acara ini mengesan perubahan status pengesahihan dwifaktor pengguna.",
 	"logentry-oath-disable-other": "$1 {{GENDER:$2|melumpuhkan}} pengesahihan dwifaktor $3",
-	"logentry-oath-verify": "$1 {{JANTINA:$2|memeriksa}} sekiranya $3 telah mendayakan pengesahihan dwifaktor",
+	"logentry-oath-verify": "$1 {{GENDER:$2|telah memeriksa}} sekiranya $3 telah mendayakan pengesahihan dwifaktor",
 	"log-action-filter-oath": "Jenis operasi pengesahihan dwifaktor:",
 	"log-action-filter-oath-verify": "Memeriksa sama ada pengesahihan dwifaktor diaktifkan",
 	"log-action-filter-oath-disable-other": "Melumpuhkan pengesahihan dwifaktor untuk pengguna lain",
