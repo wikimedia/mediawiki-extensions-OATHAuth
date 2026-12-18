@@ -33,7 +33,7 @@
 	"oathauth-recoverycodes-copy": "رونوشت",
 	"oathauth-recoverycodes-copy-success": "کدهای بازیابی در کلیپ‌بورد شما کپی شدند!",
 	"oathauth-recoverycodes-create-label": "ایجاد {{PLURAL:$1|یک کد بازیابی جدید|کدهای بازیابی جدید}}",
-	"oathauth-recoverycodes-too-many-instances": "بیش از یک کد بازیابی برای این کاربر در پایگاه داده یافت شد.",
+	"oathauth-recoverycodes-too-many-instances": "بیش از یک کد بازیابی برای این کاربر در پایگاه‌داده یافت شد.",
 	"oathauth-recoverycodes-exist": "شما از پیش دارای کد بازیابی هستید. این کدها در اینجا آمده‌اند تا بتوانید آن‌ها را رونویسی کنید یا در یک مکان امن بارگیری کنید.",
 	"oathauth-recoverycodes-header": "گزینه‌های بازیابی",
 	"oathauth-recoverycodes-header-create": "ایجاد کدهای بازیابی تازه",
