@@ -1,0 +1,41 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"oathauth-webauthn-module-label": "حفاظتی چابی",
+	"oathauth-webauthn-javascript-required": "حفاظتی چابی ورتݨ کیتے تہاݙے براؤزر وچ JavaScript چالو ہووݨا چاہیدا ہے۔",
+	"oathauth-webauthn-ui-login-prompt": "اپݨی حفاظتی چابی ورتو یا اپݨے براؤزر دیاں ہدایتاں تے عمل کرو۔",
+	"oathauth-webauthn-ui-add-key": "چابی شامل کرو",
+	"oathauth-webauthn-error-browser-unsupported": "ایہ براؤزر حفاظتی چابی توثیق دی سہولت کائنی ݙیندا، یا ایہ ایں ویب سائٹ کیتے دستیاب کائنی۔ مہربانی کر تے ٻئے براؤزر نال کوشش کرو۔ [https://www.mediawiki.org/wiki/Extension:OATHAuth#WebAuthn_browser_support ہور پڑھو]",
+	"oathauth-webauthn-error-browser-unsupported-console": "ایہ براؤزر حفاظتی چابی توثیق دی سہولت کائنی ݙیندا، یا ایہ ایں ویب سائٹ کیتے دستیاب کائنی۔",
+	"oathauth-webauthn-error-auth-generic": "توثیق دا عمل رک ڳیا۔ مہربانی کر تے توثیق دا عمل ول شروع کرو۔",
+	"oathauth-webauthn-error-reg-generic": "تہاݙی چابی دی تصدیق کائنی تھی سڳی۔ مہربانی کر تے رجسٹریشن دا عمل ول شروع کرو۔",
+	"oathauth-webauthn-registered-keys-section-name": "رجسٹرڈ چابیاں",
+	"oathauth-webauthn-ui-remove-key": "ہٹاوو",
+	"oathauth-webauthn-error-module-not-enabled": "ماڈیول \"$1\" {{GENDER:$2|ورتن آلے \"$2\"}} کیتے چالو کائنی۔",
+	"oathauth-webauthn-error-verification-failed": "WebAuthn تصدیق ناکام تھئی۔",
+	"oathauth-webauthn-error-passkey-verification-failed": "پاسکی تصدیق ناکام تھئی۔",
+	"oathauth-webauthn-error-credentials-missing": "WebAuthn سنداں کائنی بھیجیاں ڳئیاں۔",
+	"oathauth-webauthn-error-cannot-register": "{{GENDER:$1|ورتن آلا \"$1\"}} نویں سند رجسٹر کائنی کر سڳدا۔",
+	"oathauth-webauthn-error-invalid-new-key": "ماڈیول دی واپس کیتی ڳئی نویں چابی لوڑ آلی قسم دی کائنی۔",
+	"oathauth-webauthn-error-registration-failed": "نویں چابی رجسٹریشن ناکام تھئی۔",
+	"oathauth-webauthn-ui-key-register-help": "اپݨی چابی کیتے نک ناں چݨو:",
+	"oathauth-webauthn-error-cannot-remove-key": "چابی کائنی ہٹائی ونڄ سڳدی۔",
+	"oathauth-webauthn-error-get-authinfo-fail": "توثیق معلومات کائنی گھدی ونڄ سڳی۔",
+	"oathauth-webauthn-add-key-section-name": "نویں حفاظتی چابی رجسٹر کرو",
+	"oathauth-webauthn-error-get-reginfo-fail": "رجسٹریشن معلومات کائنی گھدی ونڄ سڳی۔",
+	"oathauth-webauthn-module-description": "WebAuthn تجرباتی حالت وچ ہے۔ ایہ فی الحال گم یا خراب تصدیقی آلات کیتے بحالی دا کوئی اختیار نئیں ݙیندا۔\n\n[https://en.wikipedia.org/wiki/WebAuthn WebAuthn بارے ہور ڄاݨو]",
+	"oathauth-webauthn-ui-reload-page-label": "صفحہ ول لوڈ کرو",
+	"oathauth-webauthn-authentication-info-label": "توثیق ڈیٹا",
+	"oathauth-webauthn-authentication-info-help": "سند گھنݨ کیتے کلائنٹ کوں ݙتا ڳیا توثیق ڈیٹا",
+	"oathauth-webauthn-credential-label": "ورتن آلا سند",
+	"oathauth-webauthn-credential-help": "توثیق ڈیٹا دی بنیاد تے ورتن آلا سند",
+	"oathauth-webauthn-add-security-key": "حفاظتی چابی شامل کرو",
+	"oathauth-webauthn-auth-switch-module-label-passkey": "حفاظتی چابی یا پاسکی ورتو",
+	"oathauth-webauthn-login-passkey-button": "پاسکی نال لاگ ان کرو",
+	"oathauth-webauthn-reauth-passkey-button": "پاسکی نال جاری رکھو",
+	"oathauth-webauthn-reauth-security-key-button": "حفاظتی چابی نال جاری رکھو",
+	"oathauth-webauthn-deprecated-key": "ایہ چابی محفوظ کائنی تے اینکوں کائنی ورتݨا چاہیدا۔ مہربانی کر تے ٻئی چابی نال ول کوشش کرو۔"
+}
