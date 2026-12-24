@@ -83,6 +83,7 @@
 	"oathauth-auth-use-recovery-code": "Usar códigos de recuperación",
 	"oathauth-auth-ui": "Proporciona un código de verificación del dispositivo de autenticación.",
 	"oathauth-auth-switch-module-label": "Use una aplicación de autentificación",
+	"oathauth-auth-switch-module-keep": "(no cambiar)",
 	"oathauth-throttled": "¡Demasiados intentos! Por favor, espera unos minutos.",
 	"oathauth-login-failed": "Falló la autenticación de dos factores.",
 	"oathauth-recovery-code-login-failed": "Falló la verificación del código de recuperación.",
