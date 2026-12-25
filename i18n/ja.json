@@ -22,7 +22,8 @@
 			"ネイ",
 			"春春眠眠",
 			"Ska101~translate",
-			"Amayus"
+			"Amayus",
+			"Takatya"
 		]
 	},
 	"oathauth-desc": "HMACに基づいたワンタイムパスワードまたはWebAuthnプロトコルを利用した認証機能を提供する",
@@ -199,6 +200,7 @@
 	"oathauth-passkey-dialog-add": "パスキーを追加",
 	"oathauth-2fa-required": "あなたは二段階認証を必要とするグループのメンバーです。",
 	"oathauth-2fa-required-groups-on-project": "$3 の $2",
+	"oathauth-2fa-groups-notice-single": "あなたの{{PLURAL:$1|利用者グループ}}は二要素認証（$2、$3）が必須です。この認証方法を解除するには以下のいずれかを行う必要があります。<ul>\n<li>別の二要素認証方法を追加する。</li>\n<li>または該当する{{PLURAL:$1|利用者グループ}}を除去する。詳しくは、$4をご覧ください。</li>",
 	"oathauth-2fa-groups-notice-unknown-page": "不明なページ",
 	"listgrouprights-restrictedgroups-cond-oath.has_2fa": "利用者が二要素認証を有効化していること"
 }

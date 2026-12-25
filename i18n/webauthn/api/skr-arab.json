@@ -1,0 +1,18 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-oathauth-webauthn-summary": "رجسٹریشن/تصدیق عمل دوران سرور تے کلائنٹ دے وچکار رابطے کیتے API ماڈیول۔",
+	"apihelp-oathauth-webauthn-param-func": "چلاوݨ آلے منگے فنکشن دا ناں۔",
+	"apihelp-oathauth-webauthn-paramvalue-func-getauthinfo": "تصدیق ڄاݨکاری۔",
+	"apihelp-oathauth-webauthn-paramvalue-func-getregisterinfo": "رجسٹریشن ڄاݨکاری۔",
+	"apihelp-oathauth-webauthn-param-passkeymode": "کیا رجسٹر تھیوݨ آلی کنجی پاس کنجی موڈ وچ ہے۔ (صرف getRegisterInfo کیتے۔)",
+	"apierror-oathauth-webauthn-module-missing": "WebAuthn ماڈیول موجود کائنی۔",
+	"apierror-oathauth-webauthn-missing-credential": "کُئی اسناد ڈیٹا کائنی ݙتا ڳیا۔",
+	"apierror-oathauth-webauthn-invalid-credential": "اسناد ڈیٹا درست کائنی یا خراب شکل وچ ہے۔",
+	"apihelp-oathauth-webauthn-paramvalue-func-register": "موجودہ ورتن آلے کیتے نویں WebAuthn اسناد رجسٹر کرو۔",
+	"apihelp-oathauth-webauthn-param-credential": "براؤزر توں JSON انکوڈ WebAuthn اسناد جواب۔",
+	"apihelp-oathauth-webauthn-param-friendlyname": "نویں اسناد کیتے دوستانہ ناں۔"
+}

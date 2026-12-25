@@ -108,6 +108,7 @@
 	"oathauth-auth-recovery-code-help": "Introduce uno de tus códigos de recuperación.",
 	"oathauth-auth-ui": "Proporciona un código de verificación del dispositivo de autenticación.",
 	"oathauth-auth-switch-module-label": "Use una aplicación de autentificación",
+	"oathauth-auth-switch-module-keep": "(no cambiar)",
 	"oathauth-throttled": "¡Demasiados intentos! Por favor, espera unos minutos.",
 	"oathauth-login-failed": "Falló la autenticación de dos factores.",
 	"oathauth-recovery-code-login-failed": "Falló la verificación del código de recuperación.",
@@ -120,6 +121,7 @@
 	"logentry-oath-disable-other": "$1 {{GENDER:$2|deshabilitó}} la autenticación de dos factores de $3",
 	"logentry-oath-disable-self": "{{GENDER:$2|Deshabilitada}} autenticación de dos factores",
 	"logentry-oath-enable-self": "{{GENDER:$2|Habilitada}} autenticación de dos factores",
+	"logentry-oath-recover": "$1 {{GENDER:$2|generó}} {{PLURAL:$4|un código adicional|códigos adicionales}} de recuperación para $3",
 	"logentry-oath-verify": "$1 {{GENDER:$2|verificó}} si $3 tenía activada la autenticación en dos pasos",
 	"logentry-oath-verify-failed": "Intento fallido de autenticación en dos pasos",
 	"logentry-oath-verify-success": "Intento exitoso de autenticación en dos pasos",
@@ -155,6 +157,7 @@
 	"oathauth-notifications-enable-help": "Ayuda",
 	"oathauth-notifications-recoverycodesleft-help": "Ayuda",
 	"oathauth-notifications-recoverycodesleft-primary": "Comprobar tus preferencias para la autenticación de dos factores",
+	"oathauth-notifications-recoverycodes-generated-for-user-help": "Ayuda",
 	"oathauth-notifications-recoverycodes-generated-for-user-contact": "Contacta con la administración del sitio",
 	"oathauth-verify-enabled": "{{GENDER:$1|$1}} tiene activada la autenticación de dos factores.",
 	"oathauth-verify-disabled": "{{GENDER:$1|$1}} no tiene activada la autenticación de dos factores.",
@@ -185,5 +188,6 @@
 	"oathauth-passkey-dialog-add": "Añadir clave de acceso",
 	"oathauth-2fa-required": "Eres miembro de grupos que requieren autenticación de dos factores.",
 	"oathauth-2fa-required-groups-on-project": "$2 en $3",
+	"oathauth-2fa-groups-notice-unknown-page": "Página desconocida",
 	"listgrouprights-restrictedgroups-cond-oath.has_2fa": "El usuario tiene la autenticación de dos factores activada"
 }
