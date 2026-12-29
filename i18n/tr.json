@@ -19,7 +19,8 @@
 			"Leo",
 			"Sakblue",
 			"SaldırganSincap",
-			"LisafBia"
+			"LisafBia",
+			"Rapsar"
 		]
 	},
 	"oathauth-desc": "HMAC tabanlı tek kullanımlık parolalar kullanarak kimlik doğrulama desteği sağlar",
