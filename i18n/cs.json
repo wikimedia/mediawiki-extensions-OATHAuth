@@ -90,6 +90,7 @@
 	"logentry-oath-verify": "$1 {{GENDER:$2|zkontroloval|zkontrolovala}}, zda má $3 zapnutu dvoufaktorovou autentizaci",
 	"oathauth-ui-no-module": "Není zapnuto",
 	"oathauth-module-totp-label": "Autentizační aplikace",
+	"oathauth-module-recoverycodes-label": "Kódy pro obnovení",
 	"oathauth-ui-manage": "Spravovat",
 	"oathmanage": "Spravovat dvoufázové ověření",
 	"accountsecurity": "Zabezpečení účtu",
